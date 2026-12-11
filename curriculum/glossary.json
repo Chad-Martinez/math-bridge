@@ -1,0 +1,64 @@
+{
+  "terms": [
+    {
+      "english": "equation",
+      "spanish": "ecuación"
+    },
+    {
+      "english": "inequality",
+      "spanish": "desigualdad"
+    },
+    {
+      "english": "expression",
+      "spanish": "expresión"
+    },
+    {
+      "english": "factor",
+      "spanish": "factor"
+    },
+    {
+      "english": "domain",
+      "spanish": "dominio"
+    },
+    {
+      "english": "range",
+      "spanish": "rango"
+    },
+    {
+      "english": "vertex",
+      "spanish": "vértice"
+    },
+    {
+      "english": "intercept",
+      "spanish": "intersección"
+    },
+    {
+      "english": "function",
+      "spanish": "función"
+    },
+    {
+      "english": "exponent",
+      "spanish": "exponente"
+    },
+    {
+      "english": "square root",
+      "spanish": "raíz cuadrada"
+    },
+    {
+      "english": "solve",
+      "spanish": "resolver"
+    },
+    {
+      "english": "simplify",
+      "spanish": "simplificar"
+    },
+    {
+      "english": "graph",
+      "spanish": "gráfica"
+    },
+    {
+      "english": "increasing",
+      "spanish": "creciente"
+    }
+  ]
+}

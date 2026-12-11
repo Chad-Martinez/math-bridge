@@ -1,0 +1,2 @@
+# Technology choices
+React, TypeScript, Vite, Tailwind, optional shadcn/ui and Lucide; React Router; MathLive for input and KaTeX for rendering; CortexJS Compute Engine only where trusted grading can safely support it; TanStack Query, Zod; Supabase Auth, Postgres, RLS and trusted functions; Vitest and Playwright; GitHub Actions and Pages. Verify supported versions, security and licenses at implementation time. Use minimal dependencies for the diagnostic.

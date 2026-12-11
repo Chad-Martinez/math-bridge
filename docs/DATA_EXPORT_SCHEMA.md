@@ -1,0 +1,2 @@
+# JSON analysis export
+Version the export schema. Include assessment ID/version, attempt ID, timestamps, question ID/version and prompt snapshot, skills, raw answers and revisions, status, optional reasoning, confidence, language flags, glossary terms accessed, estimated active time, grading state and result provenance. Include skill totals and explicit pending-review and unanswered counts. Exclude secrets and other users' records. Explain that the learner controls the resulting local file. Export must remain meaningful if a question version changes later.

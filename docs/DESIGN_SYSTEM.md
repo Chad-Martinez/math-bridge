@@ -1,0 +1,2 @@
+# Design direction
+Adult, calm, academic and encouraging; high contrast, clear typography, generous touch targets, keyboard access, screen-reader labels and visible focus. Responsive for iPad, desktop and phone. Accessible mathematical input and a plain-text fallback. Keep navigation and save state obvious, show errors and recovery actions. Spanish terms are optional and on demand. Use print styles for assessment and results.

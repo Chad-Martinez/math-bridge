@@ -1,0 +1,272 @@
+{
+  "id": "college-algebra-diagnostic-reconstructed",
+  "version": "0.1-reconstructed",
+  "status": "requires_review",
+  "estimatedMinutes": "75–90",
+  "questions": [
+    {
+      "id": "MB-DIAG-001",
+      "order": 1,
+      "prompt": "Simplify: 3/4 + 5/6.",
+      "skillId": "skill-01",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-002",
+      "order": 2,
+      "prompt": "Simplify: 5x² + 3x² − 2x.",
+      "skillId": "skill-01",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-003",
+      "order": 3,
+      "prompt": "Evaluate 2a² − 3b when a = −2 and b = 3.",
+      "skillId": "skill-01",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-004",
+      "order": 4,
+      "prompt": "Simplify: 4(2x − 3) − 2(x + 5).",
+      "skillId": "skill-01",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-005",
+      "order": 5,
+      "prompt": "Simplify: (3x²y)(−2xy³).",
+      "skillId": "skill-01",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-006",
+      "order": 6,
+      "prompt": "Solve: 3x − 7 = 11.",
+      "skillId": "skill-02",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-007",
+      "order": 7,
+      "prompt": "Solve: 2(x − 3) = 3x + 4.",
+      "skillId": "skill-02",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-008",
+      "order": 8,
+      "prompt": "Solve: 5 − 2x > 11.",
+      "skillId": "skill-02",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-009",
+      "order": 9,
+      "prompt": "Solve: |x − 2| = 5.",
+      "skillId": "skill-02",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-010",
+      "order": 10,
+      "prompt": "Solve the system: x + y = 7 and x − y = 1.",
+      "skillId": "skill-02",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-011",
+      "order": 11,
+      "prompt": "Simplify: x³ · x⁵.",
+      "skillId": "skill-03",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-012",
+      "order": 12,
+      "prompt": "Simplify: (2x³)².",
+      "skillId": "skill-03",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-013",
+      "order": 13,
+      "prompt": "Simplify: x⁻³, with x ≠ 0.",
+      "skillId": "skill-03",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-014",
+      "order": 14,
+      "prompt": "Simplify: √72.",
+      "skillId": "skill-03",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-015",
+      "order": 15,
+      "prompt": "Solve over the real numbers: √(x + 1) = 4.",
+      "skillId": "skill-03",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-016",
+      "order": 16,
+      "prompt": "Factor completely: x² + 7x + 12.",
+      "skillId": "skill-04",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-017",
+      "order": 17,
+      "prompt": "Factor completely: 9x² − 25.",
+      "skillId": "skill-04",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-018",
+      "order": 18,
+      "prompt": "Solve: x² − 5x + 6 = 0.",
+      "skillId": "skill-04",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-019",
+      "order": 19,
+      "prompt": "Expand: (x − 2)(x + 5).",
+      "skillId": "skill-04",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-020",
+      "order": 20,
+      "prompt": "Solve: x² = 49.",
+      "skillId": "skill-04",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-021",
+      "order": 21,
+      "prompt": "If f(x) = 2x² − 3, find f(−2).",
+      "skillId": "skill-05",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-022",
+      "order": 22,
+      "prompt": "Find the domain of f(x) = √(x − 3), over the real numbers.",
+      "skillId": "skill-05",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-023",
+      "order": 23,
+      "prompt": "Using the graph, give the vertex.",
+      "skillId": "skill-05",
+      "answerType": "math_or_text",
+      "graphic": "parabola-01.svg"
+    },
+    {
+      "id": "MB-DIAG-024",
+      "order": 24,
+      "prompt": "Using the graph, give the x-intercepts.",
+      "skillId": "skill-05",
+      "answerType": "math_or_text",
+      "graphic": "parabola-01.svg"
+    },
+    {
+      "id": "MB-DIAG-025",
+      "order": 25,
+      "prompt": "Using the graph, give the y-intercept.",
+      "skillId": "skill-05",
+      "answerType": "math_or_text",
+      "graphic": "parabola-01.svg"
+    },
+    {
+      "id": "MB-DIAG-026",
+      "order": 26,
+      "prompt": "Using the graph, give the range.",
+      "skillId": "skill-05",
+      "answerType": "math_or_text",
+      "graphic": "parabola-01.svg"
+    },
+    {
+      "id": "MB-DIAG-027",
+      "order": 27,
+      "prompt": "Using the graph, state the interval where the function is increasing.",
+      "skillId": "skill-05",
+      "answerType": "math_or_text",
+      "graphic": "parabola-01.svg"
+    },
+    {
+      "id": "MB-DIAG-028",
+      "order": 28,
+      "prompt": "If f(x) = x + 2 and g(x) = 3x, find (f ∘ g)(x).",
+      "skillId": "skill-05",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-029",
+      "order": 29,
+      "prompt": "Simplify (x² − 9)/(x − 3), and state the original restriction.",
+      "skillId": "skill-06",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-030",
+      "order": 30,
+      "prompt": "Solve: 1/x = 1/3.",
+      "skillId": "skill-06",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-031",
+      "order": 31,
+      "prompt": "Simplify: 1/x + 1/(2x), with x ≠ 0.",
+      "skillId": "skill-06",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-032",
+      "order": 32,
+      "prompt": "Find the domain of 1/(x² − 4).",
+      "skillId": "skill-06",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-033",
+      "order": 33,
+      "prompt": "Solve: (x + 1)/(x − 2) = 2.",
+      "skillId": "skill-06",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-034",
+      "order": 34,
+      "prompt": "Evaluate: 2³.",
+      "skillId": "skill-07",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-035",
+      "order": 35,
+      "prompt": "Solve: 2ˣ = 16.",
+      "skillId": "skill-07",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-036",
+      "order": 36,
+      "prompt": "Evaluate: log₁₀(1000).",
+      "skillId": "skill-07",
+      "answerType": "math_or_text"
+    },
+    {
+      "id": "MB-DIAG-037",
+      "order": 37,
+      "prompt": "Solve: log₂(x) = 3.",
+      "skillId": "skill-07",
+      "answerType": "math_or_text"
+    }
+  ]
+}

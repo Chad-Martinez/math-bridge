@@ -1,0 +1,3 @@
+# Project instructions
+
+Build a new, independent MathBridge application; do not reuse or modify Math Quest source or assets. Follow the MVP and security documentation. Verify current official documentation and dependency compatibility during implementation. Keep keys and learner records private; never expose privileged credentials or private grading data in frontend assets. All access must be authorized and enforced on the server. Validate the reconstructed assessment and key before publishing. If reliable grading is unavailable, capture responses and mark them for human review; never guess correctness. Do not create paid resources without user approval. Report actual test results and any remaining limitations.

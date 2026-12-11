@@ -1,0 +1,32 @@
+{
+  "skills": [
+    {
+      "id": "skill-01",
+      "name": "Arithmetic and expressions"
+    },
+    {
+      "id": "skill-02",
+      "name": "Linear equations and inequalities"
+    },
+    {
+      "id": "skill-03",
+      "name": "Exponents and radicals"
+    },
+    {
+      "id": "skill-04",
+      "name": "Polynomials and factoring"
+    },
+    {
+      "id": "skill-05",
+      "name": "Functions and graphs"
+    },
+    {
+      "id": "skill-06",
+      "name": "Rational expressions and equations"
+    },
+    {
+      "id": "skill-07",
+      "name": "Exponential and logarithmic functions"
+    }
+  ]
+}

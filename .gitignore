@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+curriculum/*.private.json
+*.learner.json
+*.backup.json
+.trigger-tree/
+supabase/.temp/
