@@ -21,6 +21,7 @@ export async function createFixture() {
         return send({ user, access_token: jwt, token_type: 'bearer', refresh_token: randomUUID(), expires_in: 3600 });
       }
       if (path === '/auth/v1/user') return send(user);
+      if (path === '/rest/v1/practice_runs') return send([]);
       if (path === '/rest/v1/attempts') return send(attempt ? [attempt] : []);
       if (path === '/rest/v1/response_events') return send(events);
       if (path === '/rest/v1/rpc/start_attempt') {

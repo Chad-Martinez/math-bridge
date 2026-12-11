@@ -6,7 +6,7 @@ import diagnostic from '../curriculum/diagnostic.json';
 const state = vi.hoisted(() => ({ attempt: null as any, failed: false }));
 vi.mock('@supabase/supabase-js', () => ({ createClient: () => ({
  auth: { getSession: async () => ({data:{session:{user:{id:'u1'}}}}), onAuthStateChange: () => ({data:{subscription:{unsubscribe(){}}}}), signOut: async()=>({}) },
- from: (table:string) => table === 'attempts' ? {select:()=>({order:async()=>({data:state.attempt?[state.attempt]:[],error:null})})} : {select:()=>({eq:()=>({order:async()=>({data:[],error:null})})})},
+ from: (table:string) => table === 'practice_runs' ? {select:()=>({order:async()=>({data:[],error:null})})} : table === 'attempts' ? {select:()=>({order:async()=>({data:state.attempt?[state.attempt]:[],error:null})})} : {select:()=>({eq:()=>({order:async()=>({data:[],error:null})})})},
  rpc: async (name:string,args:any) => {
   if(name==='start_attempt') {state.attempt={id:'attempt-1',created_at:new Date().toISOString(),submitted_at:null,version:0,assessment:diagnostic,responses:{}};return {data:state.attempt,error:null}}
   if(name==='save_response') {if(state.failed)return {data:null,error:{message:'conflict'}};state.attempt={...state.attempt,version:state.attempt.version+1,responses:{...state.attempt.responses,[args.question]:args.response}};return {data:state.attempt,error:null}}

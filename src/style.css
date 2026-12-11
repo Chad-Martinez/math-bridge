@@ -8,3 +8,4 @@
 aside h2{font-size:21px}.link,.subtle{min-height:32px}button{max-width:100%;white-space:normal}
 @media(max-width:420px){.results{gap:1rem;flex-wrap:wrap}.card{min-width:0}.actions{align-items:stretch}.workspace-top{flex-wrap:wrap}}
 @media print{.assessment-graph figcaption{display:none}}
+.lesson article{border-top:1px solid #dce5dc;margin:24px 0;padding-top:10px}.lesson button+button{margin-left:10px}.coefficient-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}.coefficient-fields label{margin-top:0}.error{display:block;color:#9a3825;margin-top:6px}.lesson dd{margin-bottom:12px}.lesson dt{font-weight:700}

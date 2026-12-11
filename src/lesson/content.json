@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "id": "college-algebra-w1-s2-like-terms",
+  "contentVersion": 1,
+  "week": 1,
+  "session": 2,
+  "title": "Combine like terms",
+  "minutes": {
+    "min": 20,
+    "max": 25
+  },
+  "skillIds": [
+    "skill-01"
+  ],
+  "objective": "Combine terms with the same variable and exponent, keep unlike terms separate, and account for negative coefficients.",
+  "introduction": "Use paper if you like. Read the sign in front of each term, group terms with the same variable and exponent, then add the numbers in each group. Keep any standalone numbers together.",
+  "inputHelp": "Enter the coefficient of x², the coefficient of x, and the constant. Enter 0 for a term that is missing.",
+  "glossary": [
+    {
+      "term": "term",
+      "spanish": "término",
+      "definition": "A part of an expression separated from other terms by addition or subtraction. Keep the sign with the term."
+    },
+    {
+      "term": "like terms",
+      "spanish": "términos semejantes",
+      "definition": "Terms whose variable parts have the same variables raised to the same powers. Constants are like terms with other constants."
+    },
+    {
+      "term": "coefficient",
+      "spanish": "coeficiente",
+      "definition": "The number multiplying a variable part. In −x, the coefficient is −1."
+    },
+    {
+      "term": "exponent",
+      "spanish": "exponente",
+      "definition": "The number that indicates the power, such as the 2 in x²."
+    },
+    {
+      "term": "constant",
+      "spanish": "constante",
+      "definition": "A term with no variable."
+    },
+    {
+      "term": "simplify",
+      "spanish": "simplificar",
+      "definition": "Rewrite an expression in a simpler equivalent form."
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "example-01",
+      "prompt": "6x + 4x − 3",
+      "steps": [
+        "6x and 4x both have variable part x. The constant −3 is a separate term.",
+        "Add the coefficients: 6 + 4 = 10. Keep x as the variable part.",
+        "The simplified expression is 10x − 3."
+      ],
+      "coefficients": [
+        0,
+        10,
+        -3
+      ]
+    },
+    {
+      "id": "example-02",
+      "prompt": "4x² − 7x + 2x² + 3x − 5 + 2",
+      "steps": [
+        "Group the x² terms, the x terms, and the constants. Keep each term's sign.",
+        "Add within the groups: 4 + 2 = 6, −7 + 3 = −4, and −5 + 2 = −3.",
+        "The simplified expression is 6x² − 4x − 3."
+      ],
+      "coefficients": [
+        6,
+        -4,
+        -3
+      ]
+    }
+  ],
+  "coefficientOrder": [
+    "x_squared",
+    "x",
+    "constant"
+  ],
+  "guidedPractice": [
+    {
+      "id": "guided-01",
+      "prompt": "7x² + 3x²",
+      "coefficients": [
+        10,
+        0,
+        0
+      ],
+      "hints": [
+        "Check whether both terms have exactly the same variable part.",
+        "Add the two coefficients, 7 and 3. The variable part stays x²."
+      ],
+      "feedback": {
+        "default": "Both terms belong to the x² group. Check that the x and constant fields are zero.",
+        "match": [
+          {
+            "coefficients": [
+              0,
+              10,
+              0
+            ],
+            "message": "The sum of the coefficients is 10. Put it in the x² field because both original terms have exponent 2."
+          }
+        ]
+      },
+      "solution": "Both terms have variable part x². Add 7 + 3 to get 10x²."
+    },
+    {
+      "id": "guided-02",
+      "prompt": "5x² − 4x + 2x² + 9x",
+      "coefficients": [
+        7,
+        5,
+        0
+      ],
+      "hints": [
+        "Keep x² and x in separate groups.",
+        "The x² group is 5 + 2. The x group is −4 + 9."
+      ],
+      "feedback": {
+        "default": "Check the x² and x sums separately. The term −4x contributes negative four.",
+        "match": [
+          {
+            "coefficients": [
+              7,
+              13,
+              0
+            ],
+            "message": "You included 4 as positive. Read the sign with the term and combine −4 and +9."
+          }
+        ]
+      },
+      "solution": "5 + 2 = 7 in the x² group, and −4 + 9 = 5 in the x group. The result is 7x² + 5x."
+    },
+    {
+      "id": "guided-03",
+      "prompt": "3x² + 4x − 5x² + 2x + 7",
+      "coefficients": [
+        -2,
+        6,
+        7
+      ],
+      "hints": [
+        "Keep the minus sign with the term −5x².",
+        "Use 3 − 5 for x², 4 + 2 for x, and 7 for the constant."
+      ],
+      "feedback": {
+        "default": "Check all three groups separately. Keep the original signs.",
+        "match": [
+          {
+            "coefficients": [
+              2,
+              6,
+              7
+            ],
+            "message": "The x² group is 3 − 5, so its coefficient is negative. Your x and constant entries are correct."
+          }
+        ]
+      },
+      "solution": "3 − 5 = −2 and 4 + 2 = 6. The result is −2x² + 6x + 7."
+    },
+    {
+      "id": "guided-04",
+      "prompt": "−x² + 6x − 2 − 6x + 5",
+      "coefficients": [
+        -1,
+        0,
+        3
+      ],
+      "hints": [
+        "A minus sign in front of x² means its coefficient is −1.",
+        "Pair +6x with −6x and combine the standalone numbers −2 and +5."
+      ],
+      "feedback": {
+        "default": "Look for opposite terms and remember the unwritten coefficient on −x².",
+        "match": [
+          {
+            "coefficients": [
+              1,
+              0,
+              3
+            ],
+            "message": "The coefficient on −x² is −1. Your x and constant entries are correct."
+          },
+          {
+            "coefficients": [
+              -1,
+              12,
+              3
+            ],
+            "message": "The x terms have opposite signs. Their coefficients sum to zero."
+          }
+        ]
+      },
+      "solution": "The x terms cancel. The coefficient of x² stays −1, and −2 + 5 = 3. The result is −x² + 3."
+    }
+  ],
+  "independentCheck": [
+    {
+      "id": "check-01",
+      "prompt": "8x² + 3x − 2x² − 7x + 4",
+      "coefficients": [
+        6,
+        -4,
+        4
+      ],
+      "solution": "Combine 8 − 2 for x², 3 − 7 for x, and keep the constant 4. The result is 6x² − 4x + 4."
+    },
+    {
+      "id": "check-02",
+      "prompt": "−2x² + x + 2x² − 4x − 6 + 1",
+      "coefficients": [
+        0,
+        -3,
+        -5
+      ],
+      "solution": "The x² terms cancel. For x, 1 − 4 = −3. For the constant, −6 + 1 = −5. The result is −3x − 5."
+    }
+  ]
+}
