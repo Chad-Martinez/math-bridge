@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "week": 1,
+  "session": 5,
+  "id": "college-algebra-w1-s5-week-1-checkpoint",
+  "title": "Week 1 algebra checkpoint",
+  "minutes": {
+    "min": 15,
+    "max": 20
+  },
+  "skillIds": [
+    "skill-01",
+    "skill-02",
+    "skill-05"
+  ],
+  "objective": "Check how independently you can combine like terms, solve linear equations, and evaluate functions.",
+  "introduction": "Work through the six items at your own pace. Use paper if you like. You can leave any item blank. Once you submit, you can review each explanation.",
+  "independentCheck": [
+    {
+      "id": "check-01",
+      "prompt": "Simplify 6x² − 8x + 2x² + 5x − 4.",
+      "answer": [
+        8,
+        -3,
+        -4
+      ],
+      "solution": "Group like terms. The result is 8x² − 3x − 4.",
+      "answerFormat": {
+        "kind": "coefficients",
+        "order": [
+          "x_squared",
+          "x",
+          "constant"
+        ]
+      },
+      "skillId": "skill-01"
+    },
+    {
+      "id": "check-02",
+      "prompt": "Simplify 7x − 2 − 7x + 9.",
+      "answer": [
+        0,
+        0,
+        7
+      ],
+      "solution": "The x terms cancel and −2 + 9 = 7.",
+      "answerFormat": {
+        "kind": "coefficients",
+        "order": [
+          "x_squared",
+          "x",
+          "constant"
+        ]
+      },
+      "skillId": "skill-01"
+    },
+    {
+      "id": "check-03",
+      "prompt": "Solve 12 − 5x = 47.",
+      "answer": -7,
+      "solution": "Subtract 12 to get −5x = 35. Divide by −5 to get x = −7.",
+      "answerFormat": {
+        "kind": "integer"
+      },
+      "skillId": "skill-02"
+    },
+    {
+      "id": "check-04",
+      "prompt": "Solve 3(x − 1) = x + 15.",
+      "answer": 9,
+      "solution": "Distribute, then subtract x and add 3 to get 2x = 18. Divide by 2 to get x = 9.",
+      "answerFormat": {
+        "kind": "integer"
+      },
+      "skillId": "skill-02"
+    },
+    {
+      "id": "check-05",
+      "prompt": "If f(x) = 8 − 3x, find f(5).",
+      "answer": -7,
+      "solution": "Substitute 5 to get 8 − 15 = −7.",
+      "answerFormat": {
+        "kind": "integer"
+      },
+      "skillId": "skill-05"
+    },
+    {
+      "id": "check-06",
+      "prompt": "If g(x) = x² − 4x + 1, find g(−2).",
+      "answer": 13,
+      "solution": "Substitute −2 to get 4 + 8 + 1 = 13.",
+      "answerFormat": {
+        "kind": "integer"
+      },
+      "skillId": "skill-05"
+    }
+  ],
+  "lessonType": "checkpoint",
+  "workedExamples": [],
+  "guidedPractice": [],
+  "glossary": []
+}
