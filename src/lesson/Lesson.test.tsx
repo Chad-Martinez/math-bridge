@@ -20,3 +20,20 @@ it('records guided answers and independent answers only when complete',async()=>
  for(const [index,values] of [[0,['6','-4','4']],[1,['0','−3','-5']]] as const){for(const [i,label] of ['x² coefficient','x coefficient','Constant'].entries())fireEvent.change(screen.getAllByLabelText(label)[index],{target:{value:values[i]}})}
  fireEvent.click(screen.getByText('Check both answers'));await waitFor(()=>expect(stored.state.independent?.correct).toEqual([true,true]));expect(stored.completed_at).toBeTruthy();
 });
+
+it('handles signed linear answers, targeted feedback and paired checks',async()=>{
+ const {linearLesson}=await import('./model');
+ let stored:PracticeRun={id:'linear',version:0,state:{...initialState(),stage:3},completed_at:null};
+ const save=vi.fn(async (_:PracticeRun,state:PracticeRun['state'],complete:boolean)=>stored={...stored,version:stored.version+1,state,completed_at:complete?'now':null});
+ render(<Lesson run={stored} content={linearLesson} save={save} onExit={()=>{}}/>);
+ const input=screen.getByLabelText('Value of x');
+ fireEvent.change(input,{target:{value:'-'}});fireEvent.click(screen.getByText('Check answer'));expect(save).not.toHaveBeenCalled();
+ fireEvent.change(input,{target:{value:'5'}});fireEvent.click(screen.getByText('Check answer'));await screen.findByText(/20 divided by −4 is negative/);
+ fireEvent.change(input,{target:{value:'−5'}});fireEvent.click(screen.getByText('Check answer'));await screen.findByText('Correct. x = −5');expect(screen.getByText(linearLesson.guidedPractice[1].solution)).toBeTruthy();
+ cleanup();stored={...stored,state:{...initialState(),stage:5}};render(<Lesson run={stored} content={linearLesson} save={save} onExit={()=>{}}/>);
+ fireEvent.change(screen.getByLabelText('Value of x'),{target:{value:'1'}});fireEvent.click(screen.getByText('Check answer'));await screen.findByText(/constant is positive/);
+ fireEvent.change(screen.getByLabelText('Value of x'),{target:{value:'5'}});fireEvent.click(screen.getByText('Check answer'));await screen.findByText('Correct. x = 5');
+ cleanup();stored={...stored,state:{...initialState(),stage:6}};render(<Lesson run={stored} content={linearLesson} save={save} onExit={()=>{}}/>);
+ const fields=screen.getAllByLabelText('Value of x');fireEvent.change(fields[0],{target:{value:'-6'}});fireEvent.click(screen.getByText('Check both answers'));expect(stored.state.independent).toBeNull();
+ fireEvent.change(fields[1],{target:{value:'+9'}});fireEvent.click(screen.getByText('Check both answers'));await waitFor(()=>expect(stored.state.independent?.correct).toEqual([true,true]));
+});

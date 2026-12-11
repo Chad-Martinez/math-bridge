@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "college-algebra-w1-s3-linear-equations",
+  "contentVersion": 1,
+  "week": 1,
+  "session": 3,
+  "title": "Solve linear equations",
+  "minutes": {
+    "min": 20,
+    "max": 25
+  },
+  "skillIds": [
+    "skill-02"
+  ],
+  "objective": "Solve linear equations by simplifying each side and doing the same operation to both sides. Check the solution in the original equation.",
+  "introduction": "An equation says that two expressions have the same value. You can add or subtract the same amount on both sides, or multiply or divide both sides by the same nonzero number. Simplify and repeat until x is by itself. Then replace x with your answer in the original equation and see whether both sides give the same value.",
+  "inputHelp": "Enter the whole number that x equals. Include a minus sign if the answer is negative.",
+  "answerFormat": {
+    "kind": "integer",
+    "variable": "x"
+  },
+  "glossary": [
+    {
+      "term": "equation",
+      "spanish": "ecuación",
+      "definition": "A statement that two expressions have the same value."
+    },
+    {
+      "term": "both sides",
+      "spanish": "ambos lados",
+      "definition": "The expressions to the left and right of the equals sign."
+    },
+    {
+      "term": "inverse operation",
+      "spanish": "operación inversa",
+      "definition": "An operation that undoes another, such as subtraction undoing addition."
+    },
+    {
+      "term": "distribute",
+      "spanish": "distribuir",
+      "definition": "Multiply the number outside parentheses by every term inside."
+    },
+    {
+      "term": "solution",
+      "spanish": "solución",
+      "definition": "A value that makes both sides of the original equation equal."
+    },
+    {
+      "term": "substitute",
+      "spanish": "sustituir",
+      "definition": "Replace a variable with a number to find the value of an expression."
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "example-01",
+      "prompt": "4x − 7 = 13",
+      "steps": [
+        "Add 7 to both sides to get 4x = 20.",
+        "Divide both sides by 4 to get x = 5.",
+        "Check in the original equation. The left side is 4(5) − 7 = 13, which equals the right side."
+      ],
+      "answer": 5
+    },
+    {
+      "id": "example-02",
+      "prompt": "3(x + 2) = 2x + 13",
+      "steps": [
+        "Distribute 3 across both terms to get 3x + 6 = 2x + 13.",
+        "Subtract 2x from both sides to get x + 6 = 13, then subtract 6 from both sides to get x = 7.",
+        "Check in the original equation. The left side is 3(7 + 2) = 27 and the right side is 2(7) + 13 = 27."
+      ],
+      "answer": 7
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "guided-01",
+      "prompt": "5x + 8 = 23",
+      "answer": 3,
+      "hints": [
+        "Undo the addition before undoing the multiplication.",
+        "Subtract 8 from both sides. You get 5x = 15."
+      ],
+      "feedback": {
+        "default": "After subtracting 8, divide both sides by the coefficient of x.",
+        "match": [
+          {
+            "answer": 15,
+            "message": "15 is the value of 5x. Divide both sides by 5 to find x."
+          }
+        ]
+      },
+      "solution": "Subtract 8 to get 5x = 15, then divide by 5 to get x = 3. Check: 5(3) + 8 = 23."
+    },
+    {
+      "id": "guided-02",
+      "prompt": "9 − 4x = 29",
+      "answer": -5,
+      "hints": [
+        "Subtract 9 from both sides to get the x term by itself.",
+        "You get −4x = 20. Divide both sides by −4."
+      ],
+      "feedback": {
+        "default": "After subtracting 9 from both sides, keep the negative sign on the coefficient of x.",
+        "match": [
+          {
+            "answer": 5,
+            "message": "20 divided by −4 is negative. Check the sign on your answer."
+          },
+          {
+            "answer": 20,
+            "message": "20 is the value of −4x. Divide by −4 to get the value of x."
+          }
+        ]
+      },
+      "solution": "Subtract 9 to get −4x = 20, then divide by −4 to get x = −5. Check: 9 − 4(−5) = 29."
+    },
+    {
+      "id": "guided-03",
+      "prompt": "7x − 6 = 4x + 12",
+      "answer": 6,
+      "hints": [
+        "Start by gathering the x terms on one side. Subtract 4x from both sides.",
+        "You get 3x − 6 = 12. Add 6 to both sides, then divide by 3."
+      ],
+      "feedback": {
+        "default": "First gather the x terms. Then undo the subtraction before dividing.",
+        "match": [
+          {
+            "answer": 2,
+            "message": "In 3x − 6 = 12, adding 6 to both sides gives 3x = 18."
+          },
+          {
+            "answer": 18,
+            "message": "18 is the value of 3x. Divide by 3 to find x."
+          }
+        ]
+      },
+      "solution": "Subtract 4x to get 3x − 6 = 12. Add 6 to get 3x = 18, then divide by 3 to get x = 6. Check: 7(6) − 6 = 36 and 4(6) + 12 = 36."
+    },
+    {
+      "id": "guided-04",
+      "prompt": "−2(x − 3) + 5 = x − 4",
+      "answer": 5,
+      "hints": [
+        "Multiply each term inside the parentheses by −2. Pay attention to the sign of the constant.",
+        "The left side simplifies to −2x + 11. Add 2x to both sides to get 11 = 3x − 4."
+      ],
+      "feedback": {
+        "default": "Check the signs when you distribute, then collect the x terms on one side.",
+        "match": [
+          {
+            "answer": 1,
+            "message": "When you distribute −2, the constant is positive because −2 × (−3) = 6. Simplify the left side again."
+          }
+        ]
+      },
+      "solution": "Distribute and combine constants to get −2x + 11 = x − 4. Add 2x and then 4 to both sides to get 15 = 3x. Divide by 3 to get x = 5. Check: −2(5 − 3) + 5 = 1 and 5 − 4 = 1."
+    }
+  ],
+  "independentCheck": [
+    {
+      "id": "check-01",
+      "prompt": "16 − 3x = 34",
+      "answer": -6,
+      "solution": "Subtract 16 to get −3x = 18. Divide by −3 to get x = −6. Check: 16 − 3(−6) = 34."
+    },
+    {
+      "id": "check-02",
+      "prompt": "4(x − 2) + 3 = 2x + 13",
+      "answer": 9,
+      "solution": "Distribute and combine constants to get 4x − 5 = 2x + 13. Subtract 2x, add 5, and divide by 2 to get x = 9. Check: 4(9 − 2) + 3 = 31 and 2(9) + 13 = 31."
+    }
+  ]
+}
