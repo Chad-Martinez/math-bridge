@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "week": 1,
+  "session": 4,
+  "id": "college-algebra-w1-s4-evaluate-functions",
+  "title": "Evaluate functions",
+  "minutes": {
+    "min": 20,
+    "max": 25
+  },
+  "skillIds": [
+    "skill-05"
+  ],
+  "objective": "Read function notation, substitute the given input and calculate the output.",
+  "introduction": "Read f(3) as “f of 3.” It asks for the output when the input is 3. Replace every x with the input, using parentheses around a negative value. Then follow the order of operations.",
+  "independentCheck": [
+    {
+      "id": "check-01",
+      "prompt": "If r(x) = 7 − 2x, find r(6).",
+      "answer": -5,
+      "solution": "Compute 7 − 2(6) = 7 − 12 = −5."
+    },
+    {
+      "id": "check-02",
+      "prompt": "If s(x) = x² + 3x, find s(−5).",
+      "answer": 10,
+      "solution": "Compute (−5)² + 3(−5) = 25 − 15 = 10."
+    }
+  ],
+  "answerFormat": {
+    "kind": "integer"
+  },
+  "inputHelp": "Enter the integer output. Include a minus sign if needed.",
+  "glossary": [
+    {
+      "term": "function",
+      "spanish": "función",
+      "definition": "A rule that assigns exactly one output to each allowed input."
+    },
+    {
+      "term": "input",
+      "spanish": "entrada",
+      "definition": "A value supplied to a function."
+    },
+    {
+      "term": "output",
+      "spanish": "salida",
+      "definition": "The result a function gives for an input."
+    },
+    {
+      "term": "substitute",
+      "spanish": "sustituir",
+      "definition": "Replace a variable with a given value."
+    }
+  ],
+  "workedExamples": [
+    {
+      "id": "example-01",
+      "prompt": "If f(x) = 3x − 2, find f(4).",
+      "answer": 10,
+      "steps": [
+        "Replace x with 4 to get 3(4) − 2.",
+        "Multiply before subtracting. The output is 10."
+      ]
+    },
+    {
+      "id": "example-02",
+      "prompt": "If g(x) = x² + 2x − 1, find g(−3).",
+      "answer": 2,
+      "steps": [
+        "Write (−3)² + 2(−3) − 1.",
+        "Square the whole input and multiply the linear term. Then compute 9 − 6 − 1 = 2."
+      ]
+    }
+  ],
+  "guidedPractice": [
+    {
+      "id": "guided-01",
+      "prompt": "If f(x) = 2x + 5, find f(3).",
+      "answer": 11,
+      "solution": "Substitute 3 to get 2(3) + 5 = 11.",
+      "hints": [
+        "Identify the number inside f(3).",
+        "Multiply 2 by 3 before adding 5."
+      ],
+      "feedback": {
+        "default": "Replace x with 3 and follow the order of operations.",
+        "match": [
+          {
+            "answer": 3,
+            "message": "3 is the input. Use the rule to find the output."
+          }
+        ]
+      }
+    },
+    {
+      "id": "guided-02",
+      "prompt": "If g(x) = 4 − 3x, find g(−2).",
+      "answer": 10,
+      "solution": "Compute 4 − 3(−2) = 4 − (−6) = 10.",
+      "hints": [
+        "Put parentheses around −2.",
+        "The product 3(−2) is −6. Subtract that product from 4."
+      ],
+      "feedback": {
+        "default": "Keep the sign of the product when you subtract it.",
+        "match": [
+          {
+            "answer": -2,
+            "message": "The rule subtracts a negative product. That is the same as adding 6."
+          }
+        ]
+      }
+    },
+    {
+      "id": "guided-03",
+      "prompt": "If h(x) = x² − 3, find h(−4).",
+      "answer": 13,
+      "solution": "Compute (−4)² − 3 = 16 − 3 = 13.",
+      "hints": [
+        "The exponent applies to the entire input.",
+        "Square −4 before subtracting 3."
+      ],
+      "feedback": {
+        "default": "Use parentheses around the input before squaring.",
+        "match": [
+          {
+            "answer": -19,
+            "message": "(−4)² is positive because (−4)(−4) = 16."
+          }
+        ]
+      }
+    },
+    {
+      "id": "guided-04",
+      "prompt": "If p(x) = 2x² − x + 1, find p(−2).",
+      "answer": 11,
+      "solution": "Compute 2(−2)² − (−2) + 1 = 8 + 2 + 1 = 11.",
+      "hints": [
+        "Replace both occurrences of x.",
+        "First get 2(4) − (−2) + 1."
+      ],
+      "feedback": {
+        "default": "Substitute into both variable terms and keep their signs.",
+        "match": [
+          {
+            "answer": 7,
+            "message": "The rule subtracts x. Subtracting the input −2 adds 2."
+          }
+        ]
+      }
+    }
+  ]
+}

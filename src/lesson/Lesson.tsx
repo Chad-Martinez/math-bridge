@@ -6,8 +6,8 @@ type Props = { run:PracticeRun; save:(run:PracticeRun,state:LessonState,complete
 
 export function Lesson({run:initial,save,onExit,content=lesson}:Props) {
  const isInteger = content.id !== lesson.id;
- const labels = isInteger ? ['Value of x'] : ['x² coefficient','x coefficient','Constant'];
- const format = (values:number[]) => isInteger ? `x = ${values[0] < 0 ? '−'+Math.abs(values[0]) : values[0]}` : expression(values);
+ const labels = isInteger ? [content.id.includes('evaluate-functions') ? 'Function output' : 'Value of x'] : ['x² coefficient','x coefficient','Constant'];
+ const format = (values:number[]) => isInteger ? `${content.id.includes('evaluate-functions') ? 'Output' : 'x'} = ${values[0] < 0 ? '−'+Math.abs(values[0]) : values[0]}` : expression(values);
  const [run,setRun]=useState(initial);
  const [state,setState]=useState(initial.state || initialState());
  const [status,setStatus]=useState('Saved');

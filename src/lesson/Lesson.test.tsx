@@ -37,3 +37,15 @@ it('handles signed linear answers, targeted feedback and paired checks',async()=
  const fields=screen.getAllByLabelText('Value of x');fireEvent.change(fields[0],{target:{value:'-6'}});fireEvent.click(screen.getByText('Check both answers'));expect(stored.state.independent).toBeNull();
  fireEvent.change(fields[1],{target:{value:'+9'}});fireEvent.click(screen.getByText('Check both answers'));await waitFor(()=>expect(stored.state.independent?.correct).toEqual([true,true]));
 });
+
+it('checks function output and explains squaring a negative input',async()=>{
+ const {functionLesson}=await import('./model');
+ let stored:PracticeRun={id:'functions',version:0,state:{...initialState(),stage:4},completed_at:null};
+ const save=vi.fn(async (_:PracticeRun,state:PracticeRun['state'],complete:boolean)=>stored={...stored,version:stored.version+1,state,completed_at:complete?'now':null});
+ render(<Lesson run={stored} content={functionLesson} save={save} onExit={()=>{}}/>);
+ const input=screen.getByLabelText('Function output');
+ fireEvent.change(input,{target:{value:'1.3'}});fireEvent.click(screen.getByText('Check answer'));expect(save).not.toHaveBeenCalled();
+ fireEvent.change(input,{target:{value:'−19'}});fireEvent.click(screen.getByText('Check answer'));await screen.findByText(/is positive because/);
+ fireEvent.change(input,{target:{value:'12'}});fireEvent.click(screen.getByText('Check answer'));await screen.findByText(/Use parentheses around the input before squaring/);
+ fireEvent.change(input,{target:{value:'+13'}});fireEvent.click(screen.getByText('Check answer'));await screen.findByText('Correct. Output = 13');
+});
